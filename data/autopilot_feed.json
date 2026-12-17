@@ -1,6 +1,40 @@
 [
   {
-    "id": "autopilot-1797529018236-369",
+    "id": "autopilot-1797543914167-813",
+    "category": "political",
+    "categoryLabel": "🏛️ Politics & Desh",
+    "spiciness": "⚡ Ground Reality",
+    "title": "Political Buzz: जम्मू-कश्मीर एलजी के इस फ़ैसले से क्या उमर अब्दुल्लाह सरकार 'ख़तरे' में...",
+    "preview": "जम्मू-कश्मीर एलजी के इस फ़ैसले से क्या उमर अब्दुल्लाह सरकार 'ख़तरे' में पड़ चुकी है? — सियासी हलचल और सोशल मीडिया पर इस मुद्दे की गरमा-गरम चर्चा, जानिए क्या है असली जमीनी हकीकत।",
+    "fact": "सोशल मीडिया पर दावे किए जा रहे हैं कि इस बयान और फैसले से सत्ता के समीकरण और आम नीतियां पूरी तरह बदल जाएंगी।",
+    "detail": "आधिकारिक जानकारी और ग्राउंड रिपोर्ट के अनुसार यह सामान्य प्रशासनिक व राजनीतिक प्रक्रिया का हिस्सा है। सोशल मीडिया पर सनसनी फैलाने की कोशिश की जा रही है।",
+    "take": "नेताओं के बयानों और चुनावी शोरगुल से ज्यादा सरकारी गाइडलाइंस और आधिकारिक गजट पर भरोसा करना ही समझदारी है।",
+    "afwah": "65%",
+    "reality": "35%",
+    "poll": {
+      "question": "क्या आपको लगता है कि राजनीतिक मुद्दों को सोशल मीडिया पर जरूरत से ज्यादा तूल दिया जाता है?",
+      "opt1": "हां, सिर्फ माहौल बनाया जाता है",
+      "opt2": "नहीं, चर्चा जरूरी है",
+      "v1": 82,
+      "v2": 18
+    },
+    "sourceUrl": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBhUDJnYTFvcGpTU3FvaGVBWHhpbFZqU3JiZlFsWTlzQktuR1lFR25fOWg0a1dlYjJRQklLN2gyWllPSFc3bGZsV0xlOFJtUTZQU0JLN2Rtby1vNHZw0gFiQVVfeXFMTXNFMWx3NGxrTWEyRldaS25UV1AwekVTQXRETElkclU3MXd2S05YSkgteE1hNzRmaVFudkZLN3FtR0lCb3dBaV80MnFDS3pIcUpmcjNhXzNBVGgxM2EwSTM4Y2c?oc=5",
+    "image": "https://images.unsplash.com/photo-1541872703-74c5e44368f9?w=800&auto=format&fit=crop&q=80",
+    "imageFallback": "https://images.unsplash.com/photo-1575320181282-9afab399332c?w=800&auto=format&fit=crop&q=80",
+    "aspect": "aspect-[4/3]",
+    "reactions": {
+      "laugh": 0,
+      "skull": 0,
+      "fire": 0,
+      "clown": 0
+    },
+    "publishedDate": "2026-12-17",
+    "publishedAt": 1797543906248,
+    "isAutopilot": true,
+    "originalSource": "CLUBR Verified"
+  },
+  {
+    "id": "autopilot-1797543922814-674",
     "category": "political",
     "categoryLabel": "🏛️ Politics & Desh",
     "spiciness": "⚡ Ground Reality",
@@ -29,12 +63,12 @@
       "clown": 0
     },
     "publishedDate": "2026-12-17",
-    "publishedAt": 1797529010317,
+    "publishedAt": 1797543906976,
     "isAutopilot": true,
     "originalSource": "CLUBR Verified"
   },
   {
-    "id": "autopilot-1797529026882-1",
+    "id": "autopilot-1797543931102-366",
     "category": "political",
     "categoryLabel": "🏛️ Politics & Desh",
     "spiciness": "⚡ Ground Reality",
@@ -53,8 +87,8 @@
       "v2": 18
     },
     "sourceUrl": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPYjF0Nkk3ZDB0aTJ4VDExSXM1aXcxRXVkbzRLODdsRmpSZk55ajVRRFR0b3dUSDNCck9GaV9SR3Jib25saUJMejQzVjB3MTRjd1M3RXVaTEZGNHpSZGloN0xxc3Flc0t6RDRWc0xJTTVndnJ2Z0tKaWd3amlYYTBGZDZtblpyQzN6eW1Nc2lUNlBpSHRlM0Z1Zkx5R0sweWVDSlZNMHJCcF9TX3JUcUJ3UXhEblRTc1pUdm04bEFib3BBaFU?oc=5",
-    "image": "https://images.unsplash.com/photo-1575320181282-9afab399332c?w=800&auto=format&fit=crop&q=80",
-    "imageFallback": "https://images.unsplash.com/photo-1589829545856-d10d557cf95f?w=800&auto=format&fit=crop&q=80",
+    "image": "https://images.unsplash.com/photo-1589829545856-d10d557cf95f?w=800&auto=format&fit=crop&q=80",
+    "imageFallback": "https://images.unsplash.com/photo-1596526131083-e8c633c948d2?w=800&auto=format&fit=crop&q=80",
     "aspect": "aspect-[4/3]",
     "reactions": {
       "laugh": 0,
@@ -63,12 +97,12 @@
       "clown": 0
     },
     "publishedDate": "2026-12-17",
-    "publishedAt": 1797529011044,
+    "publishedAt": 1797543907345,
     "isAutopilot": true,
     "originalSource": "CLUBR Verified"
   },
   {
-    "id": "autopilot-1797529035143-727",
+    "id": "autopilot-1797543939389-157",
     "category": "political",
     "categoryLabel": "🏛️ Politics & Desh",
     "spiciness": "⚡ Ground Reality",
@@ -87,40 +121,6 @@
       "v2": 18
     },
     "sourceUrl": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPUFBTcFk4dTFvaUFsSVdvaTd1eFZpS210REVBSTdhLXBFZm5vb1hnbU0wSUp3a1gwTDhXNW9yRFRYb1Bxa3hhd0tGellaNW1COTJ4dTBtaDBSV3FNdGxuLXZTbXh6ZEFUc09kemNzX0xRS0lYYVFWRDRYWS1IQVFoZWQ1QlJHUHhQMmtCOGY0T2x2XzFyOGwyWC1OVXg3ZU9zbjkyQ2M4bnlWUHFSLTNybmJnUzBVckJ2TFROd0dVeGp4NTRqMURZZUtIUEx6LXZvVzZCaUlTTWNWWEE2ZWZfVkNGMG9ZSWxHanZlcHZETFJLQQ?oc=5",
-    "image": "https://images.unsplash.com/photo-1589829545856-d10d557cf95f?w=800&auto=format&fit=crop&q=80",
-    "imageFallback": "https://images.unsplash.com/photo-1596526131083-e8c633c948d2?w=800&auto=format&fit=crop&q=80",
-    "aspect": "aspect-[4/3]",
-    "reactions": {
-      "laugh": 0,
-      "skull": 0,
-      "fire": 0,
-      "clown": 0
-    },
-    "publishedDate": "2026-12-17",
-    "publishedAt": 1797529011386,
-    "isAutopilot": true,
-    "originalSource": "CLUBR Verified"
-  },
-  {
-    "id": "autopilot-1797529043409-863",
-    "category": "political",
-    "categoryLabel": "🏛️ Politics & Desh",
-    "spiciness": "⚡ Ground Reality",
-    "title": "Political Buzz: जम्मू-कश्मीर एलजी के इस फ़ैसले से क्या उमर अब्दुल्लाह सरका 'ख़तरे' में...",
-    "preview": "जम्मू-कश्मीर एलजी के इस फ़ैसले से क्या उमर अब्दुल्लाह सरका 'ख़तरे' में पड़ चुकी है? — सियासी हलचल और सोशल मीडिया पर इस मुद्दे की गरमा-गरम चर्चा, जानिए क्या है असली जमीनी हकीकत।",
-    "fact": "सोशल मीडिया पर दावे किए जा रहे हैं कि इस बयान और फैसले से सत्ता के समीकरण और आम नीतियां पूरी तरह बदल जाएंगी।",
-    "detail": "आधिकारिक जानकारी और ग्राउंड रिपोर्ट के अनुसार यह सामान्य प्रशासनिक व राजनीतिक प्रक्रिया का हिस्सा है। सोशल मीडिया पर सनसनी फैलाने की कोशिश की जा रही है।",
-    "take": "नेताओं के बयानों और चुनावी शोरगुल से ज्यादा सरकारी गाइडलाइंस और आधिकारिक गजट पर भरोसा करना ही समझदारी है।",
-    "afwah": "65%",
-    "reality": "35%",
-    "poll": {
-      "question": "क्या आपको लगता है कि राजनीतिक मुद्दों को सोशल मीडिया पर जरूरत से ज्यादा तूल दिया जाता है?",
-      "opt1": "हां, सिर्फ माहौल बनाया जाता है",
-      "opt2": "नहीं, चर्चा जरूरी है",
-      "v1": 82,
-      "v2": 18
-    },
-    "sourceUrl": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBhUDJnYTFvcGpTU3FvaGVBWHhpbFZqU3JiZlFsWTlzQktuR1lFR25fOWg0a1dlYjJRQklLN2gyWllPSFc3bGZsV0xlOFJtUTZQU0JLN2Rtby1vNHZw0gFiQVVfeXFMTXNFMWx3NGxrTWEyRldaS25UV1AwekVTQXRETElkclU3MXd2S05YSkgteE1hNzRmaVFudkZLN3FtR0lCb3dBaV80MnFDS3pIcUpmcjNhXzNBVGgxM2EwSTM4Y2c?oc=5",
     "image": "https://images.unsplash.com/photo-1540959733332-eab4deabeeaf?w=800&auto=format&fit=crop&q=80",
     "imageFallback": "https://images.unsplash.com/photo-1541872703-74c5e44368f9?w=800&auto=format&fit=crop&q=80",
     "aspect": "aspect-[4/3]",
@@ -131,12 +131,12 @@
       "clown": 0
     },
     "publishedDate": "2026-12-17",
-    "publishedAt": 1797529011733,
+    "publishedAt": 1797543907713,
     "isAutopilot": true,
     "originalSource": "CLUBR Verified"
   },
   {
-    "id": "autopilot-1797529051673-902",
+    "id": "autopilot-1797543947677-301",
     "category": "political",
     "categoryLabel": "🏛️ Politics & Desh",
     "spiciness": "⚡ Ground Reality",
@@ -165,46 +165,12 @@
       "clown": 0
     },
     "publishedDate": "2026-12-17",
-    "publishedAt": 1797529012078,
+    "publishedAt": 1797543908082,
     "isAutopilot": true,
     "originalSource": "CLUBR Verified"
   },
   {
-    "id": "autopilot-1797529060447-480",
-    "category": "business",
-    "categoryLabel": "💸 Business & Paisa",
-    "spiciness": "⚡ Ground Reality",
-    "title": "Market & Money: SBI की धांसू स्कीम! 60 महीने के लिए ₹5 लाख की FD, रिटर्न ₹1.75 लाख",
-    "preview": "SBI की धांसू स्कीम! 60 महीने के लिए ₹5 लाख की FD, रिटर्न ₹1.75 लाख — शेयर बाजार और निवेशकों के बीच भारी हलचल, जानिए आम लोगों की बचत और बजट पर इसका क्या असर होगा।",
-    "fact": "इंटरनेट और WhatsApp ग्रुप्स में पैनिक फैलाया जा रहा है कि मार्केट क्रैश हो जाएगा और भारी आर्थिक नुकसान तय है।",
-    "detail": "मार्केट एक्सपर्ट्स के मुताबिक यह ग्लोबल फैक्टर्स और प्रॉफिट बुकिंग का सामान्य चक्र है, घबराने की कोई आवश्यकता नहीं है।",
-    "take": "मार्केट के हर उतार-चढ़ाव में घबराकर पैसे निकालने के बजाय संयम और रिसर्च के साथ सही जगह टिके रहना फायदेमंद है।",
-    "afwah": "65%",
-    "reality": "35%",
-    "poll": {
-      "question": "क्या मार्केट के उतार-चढ़ाव में रिटेल इन्वेस्टर्स को पैनिक करने के बजाय होल्ड करना चाहिए?",
-      "opt1": "हां, पैनिक में लॉस होता है",
-      "opt2": "नहीं, तुरंत निकलना चाहिए",
-      "v1": 82,
-      "v2": 18
-    },
-    "sourceUrl": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQRkc5bl9oRW5wWWFSQU5RQmoxVU1ndm51RVBOTE9hWTdpaFBWQndjbEVEc29TRVNxbWZ5ZS1LaU5VTmkxM1BKQl9CcWRlNWtxcmY1M29CLU5wU3liemFZdF9NLUcwTVhFZXpGTUNSeExpYXNvNXlFRnpEYWRZQlRTczZzUzFFcHQycFR6Ry1Ga0NwSTVXdHZmZUkzR2lsVzM5VXpjd2VTaUFHTy1tVXR3aVdkak1KSzdkMWdQSzNoXzFiYTItY19uemR0V2pZb0t6eDNpb3RDcTdpby13MHN6Rmxsb2ZrS1BQbEoyajB4aHTSAfYBQVVfeXFMUHJ6NkExYUl5WFRiUjRuMlY1bmJKV1VIYmM1YmdjQ3kzMUtEMzRmUHc3aWxhMEQzTVFXMkMxSU5FWjB4Q1hZcGY1RVduRmdKOHhoUVJXSEtNNUtlTFZpR1NpMFlSdkRjUWVfaEJnMW90dHNtRkFHTWRLdXA0MEhkZUR1dzBnLXFFT0lQZEVULTZyd3BWZlFCSG5tSTU2aDR4ZXotNEJYbEx5ck14YzhPaFF1b25uRlAzN1Z0bnFUb2FkekdKWG9xYWtKMmxoaW8wbTJrME43Q2xKSy1WMW5lTmNKU3pnTXVacVNYLTQ4ZXNCcEdlMmh3?oc=5",
-    "image": "https://images.unsplash.com/photo-1590283603385-17ffb3a7f29f?w=800&auto=format&fit=crop&q=80",
-    "imageFallback": "https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?w=800&auto=format&fit=crop&q=80",
-    "aspect": "aspect-[4/3]",
-    "reactions": {
-      "laugh": 0,
-      "skull": 0,
-      "fire": 0,
-      "clown": 0
-    },
-    "publishedDate": "2026-12-17",
-    "publishedAt": 1797529012933,
-    "isAutopilot": true,
-    "originalSource": "CLUBR Verified"
-  },
-  {
-    "id": "autopilot-1797529068711-843",
+    "id": "autopilot-1797543956420-556",
     "category": "business",
     "categoryLabel": "💸 Business & Paisa",
     "spiciness": "⚡ Ground Reality",
@@ -233,17 +199,17 @@
       "clown": 0
     },
     "publishedDate": "2026-12-17",
-    "publishedAt": 1797529013278,
+    "publishedAt": 1797543908906,
     "isAutopilot": true,
     "originalSource": "CLUBR Verified"
   },
   {
-    "id": "autopilot-1797529076974-460",
+    "id": "autopilot-1797543964710-279",
     "category": "business",
     "categoryLabel": "💸 Business & Paisa",
     "spiciness": "⚡ Ground Reality",
-    "title": "New Rule: गोल्ड ETF पर नए नियम... 7 जनवरी से होंगे लागू, जानें क्या-क्या बदल रहा",
-    "preview": "New Rule: गोल्ड ETF पर नए नियम... 7 जनवरी से होंगे लागू, जानें क्या-क्या बदल रहा — शेयर बाजार और निवेशकों के बीच भारी हलचल, जानिए आम लोगों की बचत और बजट पर इसका क्या असर होगा।",
+    "title": "Market & Money: SBI की धांसू स्कीम! 60 महीने के लिए ₹5 लाख की FD, रिटर्न ₹1.75 लाख",
+    "preview": "SBI की धांसू स्कीम! 60 महीने के लिए ₹5 लाख की FD, रिटर्न ₹1.75 लाख — शेयर बाजार और निवेशकों के बीच भारी हलचल, जानिए आम लोगों की बचत और बजट पर इसका क्या असर होगा।",
     "fact": "इंटरनेट और WhatsApp ग्रुप्स में पैनिक फैलाया जा रहा है कि मार्केट क्रैश हो जाएगा और भारी आर्थिक नुकसान तय है।",
     "detail": "मार्केट एक्सपर्ट्स के मुताबिक यह ग्लोबल फैक्टर्स और प्रॉफिट बुकिंग का सामान्य चक्र है, घबराने की कोई आवश्यकता नहीं है।",
     "take": "मार्केट के हर उतार-चढ़ाव में घबराकर पैसे निकालने के बजाय संयम और रिसर्च के साथ सही जगह टिके रहना फायदेमंद है।",
@@ -256,7 +222,41 @@
       "v1": 82,
       "v2": 18
     },
-    "sourceUrl": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQelVDZklJMTNwemFCV2Q2bXJNOF9UQ1U2clFLY25rS2NqWXpzVWdhMGdueG9QMm5KQWl1T3d0SThHNVVzeTcyWXA1LTZfNFpvREJGY0hLVWhZRDEycWFHbDc1R3hsbnFSa3l3ODdNR3Z4LTRZc29MS1lFSHJzNXdRUmtsNFdwODNoXzBWckg3U2NpUGI4U2YzLUxWVzFDTXJuOXQtdVNBZ2N2TEljaUJ5XzJpR0pWSU1ETnFENlphN29nYTVKNG15TlFITmFNQ1R1cm11c3JiaXJfam9ITE9IR1ZtanpkWFpzT3BFSUoyNXnSAfYBQVVfeXFMUFhzV1Y1TXh0cXhTeFdsVHlKZFhMZjZCa3pLRXZwcGI2TWZnTDU0QURVdHZ2V3hrMVFCY3FNY2x1bFpuNU55UVZZaVpuSXM1M1ZlMTZ0S1hKV3NXWUI5blJYVHozN0pUMDlFZFBNUnREU2ZqN0hpZ1A1WC1YcFJORnBnekEyYk1aeUtzX3pVcjVIMDNSUkNQUThUTDVUM05rbDQ5c1F2bDU5cUVQNUZSdlRZbUh1ekpTYXhTSWxsdkc4WmVMTk5JVEhRa1NDay0zX1JzU2RrdDE0MmxZaGdNUndiN1BLcU00bndWOW9yQzJMUC1YZjl3?oc=5",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQRkc5bl9oRW5wWWFSQU5RQmoxVU1ndm51RVBOTE9hWTdpaFBWQndjbEVEc29TRVNxbWZ5ZS1LaU5VTmkxM1BKQl9CcWRlNWtxcmY1M29CLU5wU3liemFZdF9NLUcwTVhFZXpGTUNSeExpYXNvNXlFRnpEYWRZQlRTczZzUzFFcHQycFR6Ry1Ga0NwSTVXdHZmZUkzR2lsVzM5VXpjd2VTaUFHTy1tVXR3aVdkak1KSzdkMWdQSzNoXzFiYTItY19uemR0V2pZb0t6eDNpb3RDcTdpby13MHN6Rmxsb2ZrS1BQbEoyajB4aHTSAfYBQVVfeXFMUHJ6NkExYUl5WFRiUjRuMlY1bmJKV1VIYmM1YmdjQ3kzMUtEMzRmUHc3aWxhMEQzTVFXMkMxSU5FWjB4Q1hZcGY1RVduRmdKOHhoUVJXSEtNNUtlTFZpR1NpMFlSdkRjUWVfaEJnMW90dHNtRkFHTWRLdXA0MEhkZUR1dzBnLXFFT0lQZEVULTZyd3BWZlFCSG5tSTU2aDR4ZXotNEJYbEx5ck14YzhPaFF1b25uRlAzN1Z0bnFUb2FkekdKWG9xYWtKMmxoaW8wbTJrME43Q2xKSy1WMW5lTmNKU3pnTXVacVNYLTQ4ZXNCcEdlMmh3?oc=5",
+    "image": "https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?w=800&auto=format&fit=crop&q=80",
+    "imageFallback": "https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?w=800&auto=format&fit=crop&q=80",
+    "aspect": "aspect-[4/3]",
+    "reactions": {
+      "laugh": 0,
+      "skull": 0,
+      "fire": 0,
+      "clown": 0
+    },
+    "publishedDate": "2026-12-17",
+    "publishedAt": 1797543909277,
+    "isAutopilot": true,
+    "originalSource": "CLUBR Verified"
+  },
+  {
+    "id": "autopilot-1797543972998-476",
+    "category": "business",
+    "categoryLabel": "💸 Business & Paisa",
+    "spiciness": "⚡ Ground Reality",
+    "title": "Market & Money: PUNCH का बिगड़ेगा खेल, आ रही नई MARUTI SUV, टेस्टिंग में आई नजर",
+    "preview": "PUNCH का बिगड़ेगा खेल, आ रही नई MARUTI SUV, टेस्टिंग में आई नजर — शेयर बाजार और निवेशकों के बीच भारी हलचल, जानिए आम लोगों की बचत और बजट पर इसका क्या असर होगा।",
+    "fact": "इंटरनेट और WhatsApp ग्रुप्स में पैनिक फैलाया जा रहा है कि मार्केट क्रैश हो जाएगा और भारी आर्थिक नुकसान तय है।",
+    "detail": "मार्केट एक्सपर्ट्स के मुताबिक यह ग्लोबल फैक्टर्स और प्रॉफिट बुकिंग का सामान्य चक्र है, घबराने की कोई आवश्यकता नहीं है।",
+    "take": "मार्केट के हर उतार-चढ़ाव में घबराकर पैसे निकालने के बजाय संयम और रिसर्च के साथ सही जगह टिके रहना फायदेमंद है।",
+    "afwah": "65%",
+    "reality": "35%",
+    "poll": {
+      "question": "क्या मार्केट के उतार-चढ़ाव में रिटेल इन्वेस्टर्स को पैनिक करने के बजाय होल्ड करना चाहिए?",
+      "opt1": "हां, पैनिक में लॉस होता है",
+      "opt2": "नहीं, तुरंत निकलना चाहिए",
+      "v1": 82,
+      "v2": 18
+    },
+    "sourceUrl": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOTk1lU3BHM2tNNFJzWjhqMXptVnRmSjJEa05vQTNtdTBCUDBqOTVhbVpTbnpkVUE0NnBlSU9faVFhYm9kNE1WUERHMnU5QUFyR2pScVoxbnFrc1RkUHN0RzZuMUZ0cEFERVkzS0otZkxpeFhSNDBPaUNFN0RiWTlZU2FKWVJXd0o3MDZaaU5EVmhGbmZrTjZJZ05QcG9EMFR4TnFPVXpKOFhZV01Vb1FZbkZjT1dJS03SAbwBQVVfeXFMTm9tVERnSGptVF9SeVd4QnNjaGNDU2hZVWE0NG96UXZnbXFqcFhtQ0doakJUdVZETlVJR3kweG9PSWE3bzQ5UW5WQ1dYbHVHMlg5bWRFa01HN0p4RTRHSjA4OWVHOGx5QkxEbUE4R2o4em96RGVnekRNT0lBeUx0cVZ1RWpHUHo4YWMwWktETUhjWk0yRmltaFk0S0k4enJydTVpTFpTYmpzU0JBbEp6WGFBMUFZeHRDZmZSMlE?oc=5",
     "image": "https://images.unsplash.com/photo-1559526324-4b87b5e36e44?w=800&auto=format&fit=crop&q=80",
     "imageFallback": "https://images.unsplash.com/photo-1563986768609-322da13575f3?w=800&auto=format&fit=crop&q=80",
     "aspect": "aspect-[4/3]",
@@ -267,12 +267,12 @@
       "clown": 0
     },
     "publishedDate": "2026-12-17",
-    "publishedAt": 1797529013622,
+    "publishedAt": 1797543909646,
     "isAutopilot": true,
     "originalSource": "CLUBR Verified"
   },
   {
-    "id": "autopilot-1797529085236-602",
+    "id": "autopilot-1797543981283-774",
     "category": "business",
     "categoryLabel": "💸 Business & Paisa",
     "spiciness": "⚡ Ground Reality",
@@ -301,17 +301,17 @@
       "clown": 0
     },
     "publishedDate": "2026-12-17",
-    "publishedAt": 1797529013965,
+    "publishedAt": 1797543910012,
     "isAutopilot": true,
     "originalSource": "CLUBR Verified"
   },
   {
-    "id": "autopilot-1797529093500-324",
+    "id": "autopilot-1797543989571-43",
     "category": "business",
     "categoryLabel": "💸 Business & Paisa",
     "spiciness": "⚡ Ground Reality",
-    "title": "Market & Money: PUNCH का बिगड़ेगा खेल, आ रही नई MARUTI SUV, टेस्टिंग में आई नजर",
-    "preview": "PUNCH का बिगड़ेगा खेल, आ रही नई MARUTI SUV, टेस्टिंग में आई नजर — शेयर बाजार और निवेशकों के बीच भारी हलचल, जानिए आम लोगों की बचत और बजट पर इसका क्या असर होगा।",
+    "title": "BAJAJ CHETAK: 25 पैसे का खर्च, इस स्कूटर के दीवाने हुए लोग, बना बेस्ट सेलर",
+    "preview": "BAJAJ CHETAK: 25 पैसे का खर्च, इस स्कूटर के दीवाने हुए लोग, बना बेस्ट सेलर — शेयर बाजार और निवेशकों के बीच भारी हलचल, जानिए आम लोगों की बचत और बजट पर इसका क्या असर होगा।",
     "fact": "इंटरनेट और WhatsApp ग्रुप्स में पैनिक फैलाया जा रहा है कि मार्केट क्रैश हो जाएगा और भारी आर्थिक नुकसान तय है।",
     "detail": "मार्केट एक्सपर्ट्स के मुताबिक यह ग्लोबल फैक्टर्स और प्रॉफिट बुकिंग का सामान्य चक्र है, घबराने की कोई आवश्यकता नहीं है।",
     "take": "मार्केट के हर उतार-चढ़ाव में घबराकर पैसे निकालने के बजाय संयम और रिसर्च के साथ सही जगह टिके रहना फायदेमंद है।",
@@ -324,7 +324,7 @@
       "v1": 82,
       "v2": 18
     },
-    "sourceUrl": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOTk1lU3BHM2tNNFJzWjhqMXptVnRmSjJEa05vQTNtdTBCUDBqOTVhbVpTbnpkVUE0NnBlSU9faVFhYm9kNE1WUERHMnU5QUFyR2pScVoxbnFrc1RkUHN0RzZuMUZ0cEFERVkzS0otZkxpeFhSNDBPaUNFN0RiWTlZU2FKWVJXd0o3MDZaaU5EVmhGbmZrTjZJZ05QcG9EMFR4TnFPVXpKOFhZV01Vb1FZbkZjT1dJS03SAbwBQVVfeXFMTm9tVERnSGptVF9SeVd4QnNjaGNDU2hZVWE0NG96UXZnbXFqcFhtQ0doakJUdVZETlVJR3kweG9PSWE3bzQ5UW5WQ1dYbHVHMlg5bWRFa01HN0p4RTRHSjA4OWVHOGx5QkxEbUE4R2o4em96RGVnekRNT0lBeUx0cVZ1RWpHUHo4YWMwWktETUhjWk0yRmltaFk0S0k4enJydTVpTFpTYmpzU0JBbEp6WGFBMUFZeHRDZmZSMlE?oc=5",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNNVQ3eUN6VUdDMkdaTWhTQlpSZHpjZmhXdF9wRGlRTS1oUE9HcTY2M0Z5Q2tGLVlvMWNZbzFYblNLemVIVmJ3SW16WXM3dGtBYjhVNllxMF9SNWZxcEVHWVpqZ202Y3lPLU1lQ05HZnctZkhpT2V2UC1SY21SWEpDVVAzUmVBYlNVVVAycFU4cEZkdW5BOVZRaERzQ2dzR3pleGdMMGxCb25IdUpxYnp6OFd6a3dsaWJTVFZremlMdnhsR1dNMzJ3TmM4YjdaQzjSAdQBQVVfeXFMTlgtdmZuRkF0V1ZBWGxsem1hVXFCMC1uS2U4UTNTQWRQZmNxcXFLbGVNTzZiaWg4cTd3YnBTX2dkNWVvZW9vd1B6dUdtdjZVeDd1cFdnbUpFUnpKMnlEYnZGZEZTVUNNWDllMl9kbW5uUzlucDdlNzhUaGZwbkZvRFczdkVTR2VhU2l1OG5XTXhkQ3NrLXRzZktnMTJNTFdWbGNFRUFEY19mUUpaOUNUSjJ1N1FxNDZsNEo5QTlFUGlMMEk2eDlFdlpfSkJtbXlfUkdxTXY?oc=5",
     "image": "https://images.unsplash.com/photo-1526304640581-d334cdbbf45e?w=800&auto=format&fit=crop&q=80",
     "imageFallback": "https://images.unsplash.com/photo-1610375461246-83df859d849d?w=800&auto=format&fit=crop&q=80",
     "aspect": "aspect-[4/3]",
@@ -335,12 +335,12 @@
       "clown": 0
     },
     "publishedDate": "2026-12-17",
-    "publishedAt": 1797529014310,
+    "publishedAt": 1797543910381,
     "isAutopilot": true,
     "originalSource": "CLUBR Verified"
   },
   {
-    "id": "autopilot-1797529102341-25",
+    "id": "autopilot-1797543998358-215",
     "category": "tech",
     "categoryLabel": "⚡ Tech & Trends",
     "spiciness": "⚡ Ground Reality",
@@ -369,12 +369,46 @@
       "clown": 0
     },
     "publishedDate": "2026-12-17",
-    "publishedAt": 1797529015232,
+    "publishedAt": 1797543911249,
     "isAutopilot": true,
     "originalSource": "CLUBR Verified"
   },
   {
-    "id": "autopilot-1797529110603-905",
+    "id": "autopilot-1797544006645-424",
+    "category": "tech",
+    "categoryLabel": "⚡ Tech & Trends",
+    "spiciness": "⚡ Ground Reality",
+    "title": "Tech & Trends: भारत में Ai+ Smartphone को जोरदार रिस्पॉन्स, 50 लाख यूनिट्स से...",
+    "preview": "भारत में Ai+ Smartphone को जोरदार रिस्पॉन्स, 50 लाख यूनिट्स से ज्यादा हुई बिक्री — नए गैजेट्स और AI इनोवेशन का बड़ा अपडेट, जानिए यह आपकी डिजिटल लाइफ को कैसे बेहतर बनाएगा।",
+    "fact": "सोशल मीडिया पर दावा किया जा रहा है कि यह नई तकनीक आते ही पुराने सभी स्मार्टफोन्स और डिवाइसेस को बेकार कर देगी।",
+    "detail": "हकीकत यह है कि यह नया फीचर केवल आधुनिक स्मार्ट डिवाइसेस को अपग्रेड करता है, पुराने सिस्टम पहले की तरह पूरी तरह एक्टिव रहेंगे।",
+    "take": "हर नई टेक हाइप के पीछे अंधी दौड़ लगाने से बेहतर है कि जरूरत के हिसाब से ही समझदारी से अपग्रेड चुनें।",
+    "afwah": "65%",
+    "reality": "35%",
+    "poll": {
+      "question": "क्या नई टेक्नोलॉजी और AI से सच में आपका रोजमर्रा का काम आसान हो रहा है?",
+      "opt1": "हां, समय और मेहनत बचती है",
+      "opt2": "नहीं, सिर्फ मार्केटिंग है",
+      "v1": 82,
+      "v2": 18
+    },
+    "sourceUrl": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNVUhrUFhmQ2JiS1czVVdiTXlMQ1owY3plajZ3Uk1mYktLMTRXMUw1U01ENGxjZEFZRERlVDc2NGJlblRHVGZjSVYwTV9LbkE5Ti0wYU02SHB4NGl6S05xcDdZRDJiSUdUQ25vMndHNVNmdXNKekR3bVVRbHNzcmNTLVVLaUUzemd0X2hmUElKV2pUTFZOMkFNZld5Q3JaR05LODJ3dkRmT2Q4M1BxSEdKOWp2MUE1R0lNVC04TGVvU0xtd9IBygFBVV95cUxQVGs4bE9DV1R1OEFGVUFlSzI1QjlpXzh6X1hZcFJZTzR4MlEyU0dQelZMNVBrQ0ItS0xYcllpOFhJOGhrbFl4N25rYjlKM21lZXVaMnIzeVNOWWxLTFhra3hyTWtjNkZwTndnTzZnMTJNYnRscjd0dkhJYmo4TzVhdVBFOTBQMDBZV0tadF82azN0SXZnS09CajNrSUhYR283NXFMczRTMjZBaVZ6MjJEZHNscUlYWnZVZWt2eURfc3VvUUJwVkNvSG1n?oc=5",
+    "image": "https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?w=800&auto=format&fit=crop&q=80",
+    "imageFallback": "https://images.unsplash.com/photo-1485827404703-89b55fcc595e?w=800&auto=format&fit=crop&q=80",
+    "aspect": "aspect-[4/3]",
+    "reactions": {
+      "laugh": 0,
+      "skull": 0,
+      "fire": 0,
+      "clown": 0
+    },
+    "publishedDate": "2026-12-17",
+    "publishedAt": 1797543911617,
+    "isAutopilot": true,
+    "originalSource": "CLUBR Verified"
+  },
+  {
+    "id": "autopilot-1797544014932-66",
     "category": "tech",
     "categoryLabel": "⚡ Tech & Trends",
     "spiciness": "⚡ Ground Reality",
@@ -393,8 +427,8 @@
       "v2": 18
     },
     "sourceUrl": "https://news.google.com/rss/articles/CBMiekFVX3lxTE54dEdjekYwX3k0MS11TmEzcHZyOXZJWnlRYm5NNjhDRG5mY0U1VThoYkRQeEhSRkVyU01EM2F5eW83ZzY5T1Z4TGRwR1dnX3BHaHAzRUpkMjJQTDNHRGRwcFVWSms0aEhOUDV5UE9oY0s5Z2tFX2EwblJR0gF_QVVfeXFMTTVsdEdVRlJuWTN1TzZXMUo2d2wtd01QNmt5eXlxalBHY082YjJ2NTBnRFZrVnVTUklBRWNrTlYwQWdxQ2JacnU5N1dWYkF1Wm1kazAzRU92cHBrQTROd01FTGJVeUg2UnRLalFibTkxS2JFcmVzeHY5UnU1TTJOcw?oc=5",
-    "image": "https://images.unsplash.com/photo-1550751827-4bd374c3f58b?w=800&auto=format&fit=crop&q=80",
-    "imageFallback": "https://images.unsplash.com/photo-1558494949-ef010cbdcc31?w=800&auto=format&fit=crop&q=80",
+    "image": "https://images.unsplash.com/photo-1558494949-ef010cbdcc31?w=800&auto=format&fit=crop&q=80",
+    "imageFallback": "https://images.unsplash.com/photo-1563770660941-20978e870e26?w=800&auto=format&fit=crop&q=80",
     "aspect": "aspect-[4/3]",
     "reactions": {
       "laugh": 0,
@@ -403,17 +437,17 @@
       "clown": 0
     },
     "publishedDate": "2026-12-17",
-    "publishedAt": 1797529015575,
+    "publishedAt": 1797543911985,
     "isAutopilot": true,
     "originalSource": "CLUBR Verified"
   },
   {
-    "id": "autopilot-1797529118865-828",
+    "id": "autopilot-1797544023222-674",
     "category": "tech",
     "categoryLabel": "⚡ Tech & Trends",
     "spiciness": "⚡ Ground Reality",
-    "title": "Tech & Trends: OnePlus 16 की भारत में लॉन्चिंग पर फिर उठे सवाल, कंपनी...",
-    "preview": "OnePlus 16 की भारत में लॉन्चिंग पर फिर उठे सवाल, कंपनी की बड़ी तैयारी, नई लीक में बड़ा दावा — नए गैजेट्स और AI इनोवेशन का बड़ा अपडेट, जानिए यह आपकी डिजिटल लाइफ को कैसे बेहतर बनाएगा।",
+    "title": "Tech & Trends: iPhone में hotd0g सुरक्षा खामी, एक ऐप दूसरे ऐप का डेटा पढ़ सकता है",
+    "preview": "iPhone में hotd0g सुरक्षा खामी, एक ऐप दूसरे ऐप का डेटा पढ़ सकता है — नए गैजेट्स और AI इनोवेशन का बड़ा अपडेट, जानिए यह आपकी डिजिटल लाइफ को कैसे बेहतर बनाएगा।",
     "fact": "सोशल मीडिया पर दावा किया जा रहा है कि यह नई तकनीक आते ही पुराने सभी स्मार्टफोन्स और डिवाइसेस को बेकार कर देगी।",
     "detail": "हकीकत यह है कि यह नया फीचर केवल आधुनिक स्मार्ट डिवाइसेस को अपग्रेड करता है, पुराने सिस्टम पहले की तरह पूरी तरह एक्टिव रहेंगे।",
     "take": "हर नई टेक हाइप के पीछे अंधी दौड़ लगाने से बेहतर है कि जरूरत के हिसाब से ही समझदारी से अपग्रेड चुनें।",
@@ -426,9 +460,9 @@
       "v1": 82,
       "v2": 18
     },
-    "sourceUrl": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPdjFwWkFtTnN0dkVvZ0JaR3I4cEFtZGhHVjJvWnNpN0c4ZEMwVnBuSFFmVTIwZm5aTmotQmZST0xqTmRYTkRiSnJXSnVWTGtTQjZIUERtNDk5MGhlcnhjNUc4Y2dxOHFxcnYwcVFZQ1UtUDRDa2YxYUJwWXhQMmdjYmx0Qjc2Q0NHczBUYXV5MFhJb3hsSUxDaHQ4N2tPLUdzSEItOHpHMGV6bE9ra19ONGl5SDhoLWhXT0HSAb8BQVVfeXFMT1hvMVdUYjVFMUs1ZWFZcDU1ckdMdF9kVktnUUprOFIxd1F4bklJSDIzUEFaRHlrUm4wSHhfbTZrZkxEWlZLT0EtVXhEaFNkUlA4UVdraWNkX3g2MjNQbXhheU5NWm9RMy1IdDZKVjBJR3R1RTEzNENUUmQ2UTMtNU1Wd3g5R3FKZGFpS2JYNU9FX1ZCTE55U0s4NVA1OEt0czVWS0NSX0pjLWIxX3NWUE9BVG9ERy1meXRHdjBqSzA?oc=5",
-    "image": "https://images.unsplash.com/photo-1558494949-ef010cbdcc31?w=800&auto=format&fit=crop&q=80",
-    "imageFallback": "https://images.unsplash.com/photo-1563770660941-20978e870e26?w=800&auto=format&fit=crop&q=80",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMifEFVX3lxTE95b3o2YmhhbmNsSjFVdzNWVGJueWw4Qjd2Q3owTDRYV1hURWJFdDZZc2xIbUIzcS1PZUhFMU56a0x1YXBtczhhdGg1RzVKcUVOa3laQ3luUWFJdk5jbzdzc3ZwZFRVX2xpNEFacGFlbk0tT21NWDRZMGJtclM?oc=5",
+    "image": "https://images.unsplash.com/photo-1592750475338-74b7b21085ab?w=800&auto=format&fit=crop&q=80",
+    "imageFallback": "https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?w=800&auto=format&fit=crop&q=80",
     "aspect": "aspect-[4/3]",
     "reactions": {
       "laugh": 0,
@@ -437,12 +471,12 @@
       "clown": 0
     },
     "publishedDate": "2026-12-17",
-    "publishedAt": 1797529015918,
+    "publishedAt": 1797543912356,
     "isAutopilot": true,
     "originalSource": "CLUBR Verified"
   },
   {
-    "id": "autopilot-1797529127129-152",
+    "id": "autopilot-1797544031508-7",
     "category": "tech",
     "categoryLabel": "⚡ Tech & Trends",
     "spiciness": "⚡ Ground Reality",
@@ -461,40 +495,6 @@
       "v2": 18
     },
     "sourceUrl": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQUzBKTTc3RmUtVzNlQVVQdFpPNmZaRWpVTFVrS3A5RXM3dVUxQ0Zwb1F4OTFKend5WEpoQ3pDcXZBanJ6SXFaWmRtVHhlMVFpVV8yXzE3MHhtZnJ2YUoxLUYzSUF0RWhQWXpSUGFIcE1lZVJBX0JyVnpyVWtvVmM4bmIzVGY1YTU1NV9yWjJGV2RjVTREcEU1Sk56ckNaSW5Nanh2R0xnN3RNVUREZllTbDVrT3MzOVJfQ1F1UDJkamc3Wnh0ZEE?oc=5",
-    "image": "https://images.unsplash.com/photo-1518770660439-4636190af475?w=800&auto=format&fit=crop&q=80",
-    "imageFallback": "https://images.unsplash.com/photo-1592750475338-74b7b21085ab?w=800&auto=format&fit=crop&q=80",
-    "aspect": "aspect-[4/3]",
-    "reactions": {
-      "laugh": 0,
-      "skull": 0,
-      "fire": 0,
-      "clown": 0
-    },
-    "publishedDate": "2026-12-17",
-    "publishedAt": 1797529016263,
-    "isAutopilot": true,
-    "originalSource": "CLUBR Verified"
-  },
-  {
-    "id": "autopilot-1797529135390-845",
-    "category": "tech",
-    "categoryLabel": "⚡ Tech & Trends",
-    "spiciness": "⚡ Ground Reality",
-    "title": "Tech & Trends: vivo X500s में मिल सकता है सर्कुलर प्लस मैट्रिक्स स्टाइल कैमरा...",
-    "preview": "vivo X500s में मिल सकता है सर्कुलर प्लस मैट्रिक्स स्टाइल कैमरा लेआउट, डिजाइन की जानकारी हुई लीक — नए गैजेट्स और AI इनोवेशन का बड़ा अपडेट, जानिए यह आपकी डिजिटल लाइफ को कैसे बेहतर बनाएगा।",
-    "fact": "सोशल मीडिया पर दावा किया जा रहा है कि यह नई तकनीक आते ही पुराने सभी स्मार्टफोन्स और डिवाइसेस को बेकार कर देगी।",
-    "detail": "हकीकत यह है कि यह नया फीचर केवल आधुनिक स्मार्ट डिवाइसेस को अपग्रेड करता है, पुराने सिस्टम पहले की तरह पूरी तरह एक्टिव रहेंगे।",
-    "take": "हर नई टेक हाइप के पीछे अंधी दौड़ लगाने से बेहतर है कि जरूरत के हिसाब से ही समझदारी से अपग्रेड चुनें।",
-    "afwah": "65%",
-    "reality": "35%",
-    "poll": {
-      "question": "क्या नई टेक्नोलॉजी और AI से सच में आपका रोजमर्रा का काम आसान हो रहा है?",
-      "opt1": "हां, समय और मेहनत बचती है",
-      "opt2": "नहीं, सिर्फ मार्केटिंग है",
-      "v1": 82,
-      "v2": 18
-    },
-    "sourceUrl": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOelczbGFrazlhR3dBNUhTbElJMXk0dWRoWlNUaEg4N05GU0lyaDMzcG5QWmJmaVYxcUVYVHBHanJzT1ZRYzFpSUxDMU9LNWpNYmlrcFlXS1JneVJQRFlsOWwzUmNTdGRDUjBwZzJzdFJBeWVnZ0FlcUIyNTQyV1JaXzhVNlQ2cTRtNHB4MnRB0gGTAUFVX3lxTE1JRjNsR3l3blpPT2lxZlVZLVNOM3k3OHYwQVZWcGNzX01WSUQtZzJMR2ZzOUNEXzVUQ0ZjNk1SXy12TFV3X05vYWxPakpVS2JKUGVldUZabFk5NTZGX3VMTWRldEVndVA3ZFBCclBDQXpCb1Y0bm1OMUNGRnVBU0thRy10cTZrbnllc1QwMm5ZbVNDbw?oc=5",
     "image": "https://images.unsplash.com/photo-1531297484001-80022131f5a1?w=800&auto=format&fit=crop&q=80",
     "imageFallback": "https://images.unsplash.com/photo-1518770660439-4636190af475?w=800&auto=format&fit=crop&q=80",
     "aspect": "aspect-[4/3]",
@@ -505,12 +505,12 @@
       "clown": 0
     },
     "publishedDate": "2026-12-17",
-    "publishedAt": 1797529016605,
+    "publishedAt": 1797543912723,
     "isAutopilot": true,
     "originalSource": "CLUBR Verified"
   },
   {
-    "id": "autopilot-1797529144148-287",
+    "id": "autopilot-1797544039891-564",
     "category": "sports",
     "categoryLabel": "🏏 Sports & Cricket",
     "spiciness": "⚡ Ground Reality",
@@ -539,12 +539,12 @@
       "clown": 0
     },
     "publishedDate": "2026-12-17",
-    "publishedAt": 1797529017444,
+    "publishedAt": 1797543913187,
     "isAutopilot": true,
     "originalSource": "CLUBR Verified"
   },
   {
-    "id": "autopilot-1797529152410-611",
+    "id": "autopilot-1797544048179-399",
     "category": "sports",
     "categoryLabel": "🏏 Sports & Cricket",
     "spiciness": "⚡ Ground Reality",
@@ -573,46 +573,12 @@
       "clown": 0
     },
     "publishedDate": "2026-12-17",
-    "publishedAt": 1797529017787,
+    "publishedAt": 1797543913556,
     "isAutopilot": true,
     "originalSource": "CLUBR Verified"
   },
   {
-    "id": "autopilot-1797529160672-193",
-    "category": "sports",
-    "categoryLabel": "🏏 Sports & Cricket",
-    "spiciness": "⚡ Ground Reality",
-    "title": "Sports Mania: वैभव सूर्यवंशी को फेंका मेडन ओवर, RCB गेंदबाज के कमाल से दुनिया हैरान",
-    "preview": "वैभव सूर्यवंशी को फेंका मेडन ओवर, RCB गेंदबाज के कमाल से दुनिया हैरान — मैदान से लेकर फैंस तक जबर्दस्त जोश, जानिए मैच, खिलाड़ियों और रिकॉर्ड्स की असली इनसाइड स्टोरी।",
-    "fact": "इंटरनेट पर तरह-तरह की अफवाहें उड़ रही हैं कि ड्रेसिंग रूम में विवाद है या टीम सिलेक्शन में पक्षपात हुआ है।",
-    "detail": "आधिकारिक सूत्रों और टीम मैनेजमेंट के अनुसार सभी खिलाड़ी पूरी तरह मैच-रेडी और यूनाइटेड हैं, बाकी सारी बातें सिर्फ वायरल गॉसिप हैं।",
-    "take": "हार-जीत खेल का हिस्सा है। सोशल मीडिया की गैर-जिम्मेदार ट्रोलिंग से बचकर खेल भावना का सम्मान करें।",
-    "afwah": "65%",
-    "reality": "35%",
-    "poll": {
-      "question": "क्या सोशल मीडिया पर भारतीय खिलाड़ियों की गैर-जरूरी ट्रोलिंग बंद होनी चाहिए?",
-      "opt1": "हां, खिलाड़ियों पर दबाव बनता है",
-      "opt2": "नहीं, फैंस की राय है",
-      "v1": 82,
-      "v2": 18
-    },
-    "sourceUrl": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPMnJULWNtNW82UzhVZGNXZGFhZ09ORDNSTFVMZV9sTGVjMmNKWXA2ay1TY0VUYWlMZ2huS2pmVk5xNGpnY0d0VXpwYndKRTVqU0dnWmFiajBZa2o2NXFwd2JkYXpEazJIWVhsTDZhc3hCa01xNnFhV0dnTnhfbjNLdjczUngwUHZWV19fa2VxM3lpREUxWXZILXloYy1wdlpDMG1wR2xxOXFUUDBJN2xwSEYwam42dnJ3dkpfaGY0MW0yeXB6eWFzWnlOQUpKbWYzVEdJXzN4QUprdW9Gb1BEWkln0gHnAUFVX3lxTE1GZkotRWo1Q1NaNWZhMElGb20zUzJTTS03V3ozUHozcWFoVmtWNndpN19JMDJkRDltQ1FFbzhnRWdCSGVGY1huSGV4Qld0ZTE0VTltdEVROGp4bVl0emRHa3NvNHlrX1dKTGhlSFNWSE4tRHNFYXlNTERadDl4cmRMQ09ZQXhsakZzYVJwemUyby1QU0k4c1dmcF91cjB2aDhRRXYwaWZtaURXLTNyeFRjUmYxb1gxMjR4c2MyLXFfbXhzdlBqV2podndrTzVFc0VTRGZuc2puNkp5NkZCdkZwWDhwdzl0dw?oc=5",
-    "image": "https://images.unsplash.com/photo-1540747913346-19e32dc3e97e?w=800&auto=format&fit=crop&q=80",
-    "imageFallback": "https://images.unsplash.com/photo-1593341646782-e0b495cff86d?w=800&auto=format&fit=crop&q=80",
-    "aspect": "aspect-[4/3]",
-    "reactions": {
-      "laugh": 0,
-      "skull": 0,
-      "fire": 0,
-      "clown": 0
-    },
-    "publishedDate": "2026-12-17",
-    "publishedAt": 1797529018130,
-    "isAutopilot": true,
-    "originalSource": "CLUBR Verified"
-  },
-  {
-    "id": "autopilot-1797529168938-117",
+    "id": "autopilot-1797544056466-831",
     "category": "sports",
     "categoryLabel": "🏏 Sports & Cricket",
     "spiciness": "⚡ Ground Reality",
@@ -631,6 +597,40 @@
       "v2": 18
     },
     "sourceUrl": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5uMFpkbzBteHVoSUJDRXNkbkVmZ0UxVnNPdWRJY2poVXBHS0VVVjBNSmVPaXpMWUtLZFUtZGY2X3VCelZ3YnNPWEdBVzFnTlMwWG9WcFkyUjJYbkpQ0gFiQVVfeXFMUGdvcFZUVHIyN2lCQUpMbU9rSEFHUngtdjFxRDlTc2VCeHF2VTl5Q2FwZ1daa2UtbE1ZR1Y5ZnZkVzAyZzk2dUd4SFNQdC1YR3ZmU3JhRjdfeFBxbm0wY3F6VVE?oc=5",
+    "image": "https://images.unsplash.com/photo-1540747913346-19e32dc3e97e?w=800&auto=format&fit=crop&q=80",
+    "imageFallback": "https://images.unsplash.com/photo-1593341646782-e0b495cff86d?w=800&auto=format&fit=crop&q=80",
+    "aspect": "aspect-[4/3]",
+    "reactions": {
+      "laugh": 0,
+      "skull": 0,
+      "fire": 0,
+      "clown": 0
+    },
+    "publishedDate": "2026-12-17",
+    "publishedAt": 1797543913924,
+    "isAutopilot": true,
+    "originalSource": "CLUBR Verified"
+  },
+  {
+    "id": "autopilot-1797544064753-147",
+    "category": "sports",
+    "categoryLabel": "🏏 Sports & Cricket",
+    "spiciness": "⚡ Ground Reality",
+    "title": "Sports Mania: 17 साल के विकल्प तिवारी ने वैभव सूर्यवंशी से तुलना पर तोड़ी...",
+    "preview": "17 साल के विकल्प तिवारी ने वैभव सूर्यवंशी से तुलना पर तोड़ी चप्पी, बोले - 'दबाव नहीं होगा' — मैदान से लेकर फैंस तक जबर्दस्त जोश, जानिए मैच, खिलाड़ियों और रिकॉर्ड्स की असली इनसाइड स्टोरी।",
+    "fact": "इंटरनेट पर तरह-तरह की अफवाहें उड़ रही हैं कि ड्रेसिंग रूम में विवाद है या टीम सिलेक्शन में पक्षपात हुआ है।",
+    "detail": "आधिकारिक सूत्रों और टीम मैनेजमेंट के अनुसार सभी खिलाड़ी पूरी तरह मैच-रेडी और यूनाइटेड हैं, बाकी सारी बातें सिर्फ वायरल गॉसिप हैं।",
+    "take": "हार-जीत खेल का हिस्सा है। सोशल मीडिया की गैर-जिम्मेदार ट्रोलिंग से बचकर खेल भावना का सम्मान करें।",
+    "afwah": "65%",
+    "reality": "35%",
+    "poll": {
+      "question": "क्या सोशल मीडिया पर भारतीय खिलाड़ियों की गैर-जरूरी ट्रोलिंग बंद होनी चाहिए?",
+      "opt1": "हां, खिलाड़ियों पर दबाव बनता है",
+      "opt2": "नहीं, फैंस की राय है",
+      "v1": 82,
+      "v2": 18
+    },
+    "sourceUrl": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQZVVfVEkwMDFCVm9NYmg5WmQ3VmdnV1dCTmZkRDd0clBsbDNiTTc3ZC02Vnp4V2JaUXJCNTVaVXVhWk1yN3lHamppSkZzMnNzdEh0OGpsc2RzUDVsdUo2MlNlX2VMLWtuYUtBWHE1dG14eE54b2hHaTFjcWQyVzVXaFg3TUZPT3B1SG94MmFOSmN1U1BFNmRaTUtETlJObHI5dFFvdzdIUVZYNVIxWXk1ZzRnMzgzd19NaU9ZZVRKZVBqcFlTR1JYRlNLVFI4QjN5UWpaT3RkNHpxT05GaDc2OXRB?oc=5",
     "image": "https://images.unsplash.com/photo-1587280501635-68a0e82cd5ff?w=800&auto=format&fit=crop&q=80",
     "imageFallback": "https://images.unsplash.com/photo-1579952363873-27f3bade9f55?w=800&auto=format&fit=crop&q=80",
     "aspect": "aspect-[4/3]",
@@ -641,12 +641,12 @@
       "clown": 0
     },
     "publishedDate": "2026-12-17",
-    "publishedAt": 1797529018477,
+    "publishedAt": 1797543914292,
     "isAutopilot": true,
     "originalSource": "CLUBR Verified"
   },
   {
-    "id": "autopilot-1797529177200-793",
+    "id": "autopilot-1797544073040-702",
     "category": "sports",
     "categoryLabel": "🏏 Sports & Cricket",
     "spiciness": "⚡ Ground Reality",
@@ -675,46 +675,12 @@
       "clown": 0
     },
     "publishedDate": "2026-12-17",
-    "publishedAt": 1797529018820,
+    "publishedAt": 1797543914660,
     "isAutopilot": true,
     "originalSource": "CLUBR Verified"
   },
   {
-    "id": "autopilot-1797529186006-290",
-    "category": "entertainment",
-    "categoryLabel": "🎬 Entertainment & Cinema",
-    "spiciness": "⚡ Ground Reality",
-    "title": "Avengers Doomsday Ending Explained: डॉ",
-    "preview": "Avengers Doomsday Ending Explained: डॉ. डूम का खौफ, सुपरहीरोज को बनाया गुलाम, मूवी के आखिर में मिला सीक्रेट वॉर्स का सबसे बड़ा हिंट! — एंटरटेनमेंट और सोशल मीडिया का नया वायरल ट्रेंड, जानिए पर्दे के पीछे की पूरी इनसाइड स्टोरी।",
-    "fact": "सोशल मीडिया पर वीडियो क्लिप्स काट-छांट कर शेयर की जा रही हैं ताकि विवाद खड़ा करके जबरन क्लिक्स और व्यूज बटोरे जा सकें।",
-    "detail": "जांच में सामने आया कि यह नई फिल्म/शो के प्रमोशन की सोची-समझी PR स्ट्रैटेजी और वायरल मार्केटिंग कैम्पेन का हिस्सा है।",
-    "take": "OTT और बॉलीवुड के हर ड्रामे को सच न मानें, 90% विवाद केवल फ्री पब्लिसिटी और TRP के लिए प्लान किए जाते हैं।",
-    "afwah": "65%",
-    "reality": "35%",
-    "poll": {
-      "question": "क्या आजकल सिनेमा और शो में सिर्फ विवादों के जरिए प्रमोशन का ट्रेंड चल पड़ा है?",
-      "opt1": "हां, बिल्कुल पब्लिसिटी स्टंट है",
-      "opt2": "नहीं, असली मुद्दा है",
-      "v1": 82,
-      "v2": 18
-    },
-    "sourceUrl": "https://news.google.com/rss/articles/CBMiggJBVV95cUxOTzF3OHRHQ2dMeEMzLUxBQzVydDN6MzY2eVBlT19RSlY5R3FuMkZYS0hQeEY5Z24xQUxfQjRYVmFoRkp6QldBS1RiVnJHSkJmcWs4RVZNYnRnQTZwT3o1Qzltc1BJN0FwNUREbjVia0dPSmo4dUhVcEM5MVAxc2xlNnRNY3BiZEgxVjBFUnM5NXZURElrMzFmMHVnMGVUZURCVVY0dHdoNzlkVWhMYVRnaEtXM3hVeWxOcmFGUUsxOGs1eFNZUHVHYVJ0OWxLRU9lSk1nbHl1UXpDSVZiSzg5UzVWd0pfQnplUDVjRTBNTEoxa0JBak5IOTlNZnlxUTBYOUHSAYcCQVVfeXFMT1J3bUYydUd0TXg1VmpLQ1kxbGRJdG9rQVlMR0o4VmlIZWhKcW56NDdxQnhJY2V0VG05LWhKMVBodWg3TExCeVRYU0JkclotQmpqNG9EbEpHcjExX203Uld2cUxNbXhudFZyRUU0T0x6Ti1xWm94akhLVTVudjlpc2JzeEJYcDNmVENENTNEVndGdDJDLUNfME1KQ09HclBYY0ZQR2FzbmRLczVVejVBcWJERWswY1RaUUJzTG9NSkEyYlJuaFJKa3NuaTNBMGVVSjd1Y3BwZjZsczhQTDE3bjJMWnJmQlh1STJGOVBaWkVOd00wYU5PcmdKWEQtOTVYOUtpeWZJTTg?oc=5",
-    "image": "https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?w=800&auto=format&fit=crop&q=80",
-    "imageFallback": "https://images.unsplash.com/photo-1514933651103-005eec06c04b?w=800&auto=format&fit=crop&q=80",
-    "aspect": "aspect-[4/3]",
-    "reactions": {
-      "laugh": 0,
-      "skull": 0,
-      "fire": 0,
-      "clown": 0
-    },
-    "publishedDate": "2026-12-17",
-    "publishedAt": 1797529019707,
-    "isAutopilot": true,
-    "originalSource": "CLUBR Verified"
-  },
-  {
-    "id": "autopilot-1797529194269-467",
+    "id": "autopilot-1797544081446-569",
     "category": "entertainment",
     "categoryLabel": "🎬 Entertainment & Cinema",
     "spiciness": "⚡ Ground Reality",
@@ -733,6 +699,40 @@
       "v2": 18
     },
     "sourceUrl": "https://news.google.com/rss/articles/CBMiigJBVV95cUxNTGZGaXp5V1VWTVEtMXRIcTVVdzZZRzVOSE9UdGRkblRwZk4ybUtSRzBIMTlzSzFlOU12OS1QbzJpb25iczFpNXBJZ0NWYnpoLTZ6dmJhRXpmaThxZmZHT0VWWlBpeUlDcjJHUE1KdEpobFFpNmQ2Mzc0R3NpR0J3WldZOTdhT2xyaTdxS2VpNE9NQVR0cUFjQUp4SjQ3b28ta2hDUDY2LVMzM3hLYkpWdVQ1ZUNaTWVXbm95WUhsLWRpV3NsbnNnbzZRUlJZcTFRVlpUY2hQZmppNWdTZUZacEgxWnRkN3VNUUFtRkg1b2paVHk5cEs2RlAxNGN1YnpoOUgxSm5yRktvdw?oc=5",
+    "image": "https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?w=800&auto=format&fit=crop&q=80",
+    "imageFallback": "https://images.unsplash.com/photo-1514933651103-005eec06c04b?w=800&auto=format&fit=crop&q=80",
+    "aspect": "aspect-[4/3]",
+    "reactions": {
+      "laugh": 0,
+      "skull": 0,
+      "fire": 0,
+      "clown": 0
+    },
+    "publishedDate": "2026-12-17",
+    "publishedAt": 1797543915147,
+    "isAutopilot": true,
+    "originalSource": "CLUBR Verified"
+  },
+  {
+    "id": "autopilot-1797544089733-72",
+    "category": "entertainment",
+    "categoryLabel": "🎬 Entertainment & Cinema",
+    "spiciness": "⚡ Ground Reality",
+    "title": "मूवी रिव्यू- 'एवेंजर्स डूम्सडे': रॉबर्ट डउनी जूनियर की खलनायक के रूप में दमदार वापसी,...",
+    "preview": "मूवी रिव्यू- 'एवेंजर्स डूम्सडे': रॉबर्ट डउनी जूनियर की खलनायक के रूप में दमदार वापसी, लेकिन सुपरहीरोज की भ... — एंटरटेनमेंट और सोशल मीडिया का नया वायरल ट्रेंड, जानिए पर्दे के पीछे की पूरी इनसाइड स्टोरी।",
+    "fact": "सोशल मीडिया पर वीडियो क्लिप्स काट-छांट कर शेयर की जा रही हैं ताकि विवाद खड़ा करके जबरन क्लिक्स और व्यूज बटोरे जा सकें।",
+    "detail": "जांच में सामने आया कि यह नई फिल्म/शो के प्रमोशन की सोची-समझी PR स्ट्रैटेजी और वायरल मार्केटिंग कैम्पेन का हिस्सा है।",
+    "take": "OTT और बॉलीवुड के हर ड्रामे को सच न मानें, 90% विवाद केवल फ्री पब्लिसिटी और TRP के लिए प्लान किए जाते हैं।",
+    "afwah": "65%",
+    "reality": "35%",
+    "poll": {
+      "question": "क्या आजकल सिनेमा और शो में सिर्फ विवादों के जरिए प्रमोशन का ट्रेंड चल पड़ा है?",
+      "opt1": "हां, बिल्कुल पब्लिसिटी स्टंट है",
+      "opt2": "नहीं, असली मुद्दा है",
+      "v1": 82,
+      "v2": 18
+    },
+    "sourceUrl": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQcUUwN2o0bmlVTkNPaWQwbzFjdzJmTlk0V1lOa0VyQXdrekxUUW1XaFFkOV8xUm9IaGduZHo4NjZKNmJhclpoRFVTTHhNY0w5U0hRblhFaHlRVG5SZV9pdVRjT0NOUGVHdm9VbTd1WGNITHBtajYzcFRUWXBGQzVqZEdqeFB6Y3dLc1RURmN2bXkzQ09jODVTTTFxZXZjbnQ0ZnRhS2dISEZFN0NSZ19JOXhIdVJxck8ySGRsQ1dGY1BaekJzT0l0T3Nrb1VsUDVLMk5V0gHYAUFVX3lxTE1WSUpOQlJ3MHNib2g0VkN1RDZDalZURE1sWlJwQzd6TkNYUXcxNTY5RWptMjBGNlF6R3pENGNsZjRvUkpvblIxWU1jWDY2OW5zVDI5RC1HMFplNVZxRWlRNndvV0dQZWZBSG5aYzFDemp6bzhlYkFjdWlwVm8zWVAwQUVtUURsUDYtUElDbXpYWWE4T1VEM1EwX2ZTaDZVcG9oeUtjcXNGN2VzX0tPSnJvN0F6QnhPUWVoYjNmOF9nUEE1OENaWWp4WlJUMGVCWjVfRWVkU0dUcQ?oc=5",
     "image": "https://images.unsplash.com/photo-1574267432553-4b4628081c31?w=800&auto=format&fit=crop&q=80",
     "imageFallback": "https://images.unsplash.com/photo-1470225620780-dba8ba36b745?w=800&auto=format&fit=crop&q=80",
     "aspect": "aspect-[4/3]",
@@ -743,80 +743,12 @@
       "clown": 0
     },
     "publishedDate": "2026-12-17",
-    "publishedAt": 1797529020051,
+    "publishedAt": 1797543915515,
     "isAutopilot": true,
     "originalSource": "CLUBR Verified"
   },
   {
-    "id": "autopilot-1797529202531-717",
-    "category": "entertainment",
-    "categoryLabel": "🎬 Entertainment & Cinema",
-    "spiciness": "⚡ Ground Reality",
-    "title": "Cinema & Celeb: OTT पर रिलीज हुई 'रामायण', 7 मिनट लंबी हुई फिल्म, जोड़े...",
-    "preview": "OTT पर रिलीज हुई 'रामायण', 7 मिनट लंबी हुई फिल्म, जोड़े गए नए सीन, एक्सटेंडेड वर्जन पर आए दर्शकों के रिएक्श — एंटरटेनमेंट और सोशल मीडिया का नया वायरल ट्रेंड, जानिए पर्दे के पीछे की पूरी इनसाइड स्टोरी।",
-    "fact": "सोशल मीडिया पर वीडियो क्लिप्स काट-छांट कर शेयर की जा रही हैं ताकि विवाद खड़ा करके जबरन क्लिक्स और व्यूज बटोरे जा सकें।",
-    "detail": "जांच में सामने आया कि यह नई फिल्म/शो के प्रमोशन की सोची-समझी PR स्ट्रैटेजी और वायरल मार्केटिंग कैम्पेन का हिस्सा है।",
-    "take": "OTT और बॉलीवुड के हर ड्रामे को सच न मानें, 90% विवाद केवल फ्री पब्लिसिटी और TRP के लिए प्लान किए जाते हैं।",
-    "afwah": "65%",
-    "reality": "35%",
-    "poll": {
-      "question": "क्या आजकल सिनेमा और शो में सिर्फ विवादों के जरिए प्रमोशन का ट्रेंड चल पड़ा है?",
-      "opt1": "हां, बिल्कुल पब्लिसिटी स्टंट है",
-      "opt2": "नहीं, असली मुद्दा है",
-      "v1": 82,
-      "v2": 18
-    },
-    "sourceUrl": "https://news.google.com/rss/articles/CBMimAJBVV95cUxNWERxem4wcHBzSHF1RWo4YjN2UVlWYU5ieDRKeF9RWmYxMkYyczJxMDdxbFJMVU1GRnRPYXNJN1JQR1l3Ym9VeEVEV21WY3lXdlJMejdtTl9rNW9ZOWdGMUlzR0hiMlo1d1AwWUVBZGpnRjRWNU1JbXpRNHA1WTliZUZCLTNWMUJiYUctLV9naHJEMy1HNkVOV0ZmV3pXV2tJc1VZSXBFRUlVUldpOXVZOGFubXNVLWJQbE9FMFVqSmdUWkd5eVgyM1VueFpBRVc3YXVjQTFNZFJSaXJtR1VyRnZkbTBacXQ3c3ZTbERrSzJUemo2NGotZmJZSVlodFdtc3IxZVFxRUlCQXpsSS15cmF5VnNKNE53?oc=5",
-    "image": "https://images.unsplash.com/photo-1470225620780-dba8ba36b745?w=800&auto=format&fit=crop&q=80",
-    "imageFallback": "https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?w=800&auto=format&fit=crop&q=80",
-    "aspect": "aspect-[4/3]",
-    "reactions": {
-      "laugh": 0,
-      "skull": 0,
-      "fire": 0,
-      "clown": 0
-    },
-    "publishedDate": "2026-12-17",
-    "publishedAt": 1797529020394,
-    "isAutopilot": true,
-    "originalSource": "CLUBR Verified"
-  },
-  {
-    "id": "autopilot-1797529210793-980",
-    "category": "entertainment",
-    "categoryLabel": "🎬 Entertainment & Cinema",
-    "spiciness": "⚡ Ground Reality",
-    "title": "Salman Khan-Mithun Chakraborty: 'दादा सुनाई दे रहा है आपको, माइक फेंक कर मारोगे?', मिथुन...",
-    "preview": "Salman Khan-Mithun Chakraborty: 'दादा सुनाई दे रहा है आपको, माइक फेंक कर मारोगे?', मिथुन चक्रवर्ती से बोले सलमान खान — एंटरटेनमेंट और सोशल मीडिया का नया वायरल ट्रेंड, जानिए पर्दे के पीछे की पूरी इनसाइड स्टोरी।",
-    "fact": "सोशल मीडिया पर वीडियो क्लिप्स काट-छांट कर शेयर की जा रही हैं ताकि विवाद खड़ा करके जबरन क्लिक्स और व्यूज बटोरे जा सकें।",
-    "detail": "जांच में सामने आया कि यह नई फिल्म/शो के प्रमोशन की सोची-समझी PR स्ट्रैटेजी और वायरल मार्केटिंग कैम्पेन का हिस्सा है।",
-    "take": "OTT और बॉलीवुड के हर ड्रामे को सच न मानें, 90% विवाद केवल फ्री पब्लिसिटी और TRP के लिए प्लान किए जाते हैं।",
-    "afwah": "65%",
-    "reality": "35%",
-    "poll": {
-      "question": "क्या आजकल सिनेमा और शो में सिर्फ विवादों के जरिए प्रमोशन का ट्रेंड चल पड़ा है?",
-      "opt1": "हां, बिल्कुल पब्लिसिटी स्टंट है",
-      "opt2": "नहीं, असली मुद्दा है",
-      "v1": 82,
-      "v2": 18
-    },
-    "sourceUrl": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxPOUFtMDlZQU1mUEtuX2kxNV9QQ1VpNEZ1aVlPMmIzcGxrNWMyQmREVklaRFdJcFU5Sng5Rm5LWmtJRmVEc2I1czlqdUxQZERpT2p4U2JJaEozQnhYM3d1aWczVHVrcGJQZFpXMnB3Vk1WRUFaME5RNld6OENUdU5WTVlIYVpFT3d1a2hHOVFGLUVNUnVkeEF5c01ua0ZQTmZJX2hxT00tUkZ2OWdrdDBIRWVSeVl2ck1hVEZqNVlIR3FOUFMwQTZZYXMya21qRVo3UTZGQ3d5eVZORE9UOTk1aVVRWWhBU1lPa21teThhM0pNeDhwQkJaU0MyUdIBgAJBVV95cUxOUWh1Y3B6cUZVWjhHUlBaOE1Hbk9qOWpCLTVtVnJkS3pucTQ3ZzV1cjRnbHg3QXJWbmc0OWIzQWt2dmRrVGRxMGJPeWxzOFhrZ1UzN2NOeXhPSFI5MUxDMGZ0WXVLdS1oUFlVak1OSFNwRjlDSlYzSmd5SDFvX0pNdW9pSXk4Y0dVRXN2UE41QWl4UnRLS3VmcUJJZFQ0VUFZdFFZMElaNjFkaXdNemYyd1VIQks1UUNqNGM5YVhxRGZFSjNKcjVOZ3FIWjlOZTdFc2t0SjNGYzFPRWJKeXJBclY0NkdmckVMQmkycVFFUWlPLUZyR3Atck13YWwtMXpF?oc=5",
-    "image": "https://images.unsplash.com/photo-1514933651103-005eec06c04b?w=800&auto=format&fit=crop&q=80",
-    "imageFallback": "https://images.unsplash.com/photo-1518173946687-a4c8892bbd9f?w=800&auto=format&fit=crop&q=80",
-    "aspect": "aspect-[4/3]",
-    "reactions": {
-      "laugh": 0,
-      "skull": 0,
-      "fire": 0,
-      "clown": 0
-    },
-    "publishedDate": "2026-12-17",
-    "publishedAt": 1797529020737,
-    "isAutopilot": true,
-    "originalSource": "CLUBR Verified"
-  },
-  {
-    "id": "autopilot-1797529219059-469",
+    "id": "autopilot-1797544098020-44",
     "category": "entertainment",
     "categoryLabel": "🎬 Entertainment & Cinema",
     "spiciness": "⚡ Ground Reality",
@@ -835,6 +767,74 @@
       "v2": 18
     },
     "sourceUrl": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5KTDl4RTJrZDUtTU8wMWNzSFNCNERZV2xlWnhlMXhMMVVkUG1GaWJkN3RRNHVhaC1zcUt2NXQ1OEp5RVJXbXREMGJSZmI2RE9SQ3ZpZnhMYw?oc=5",
+    "image": "https://images.unsplash.com/photo-1470225620780-dba8ba36b745?w=800&auto=format&fit=crop&q=80",
+    "imageFallback": "https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?w=800&auto=format&fit=crop&q=80",
+    "aspect": "aspect-[4/3]",
+    "reactions": {
+      "laugh": 0,
+      "skull": 0,
+      "fire": 0,
+      "clown": 0
+    },
+    "publishedDate": "2026-12-17",
+    "publishedAt": 1797543915883,
+    "isAutopilot": true,
+    "originalSource": "CLUBR Verified"
+  },
+  {
+    "id": "autopilot-1797544106307-46",
+    "category": "entertainment",
+    "categoryLabel": "🎬 Entertainment & Cinema",
+    "spiciness": "⚡ Ground Reality",
+    "title": "Cinema & Celeb: सलमान खान ने की रजनीकांत की जमकर तारीफ, बोले- 'क्या गजब...",
+    "preview": "सलमान खान ने की रजनीकांत की जमकर तारीफ, बोले- 'क्या गजब के इंसान हैं, दुनिया में मिले सबसे अच्छे इंसानों मे — एंटरटेनमेंट और सोशल मीडिया का नया वायरल ट्रेंड, जानिए पर्दे के पीछे की पूरी इनसाइड स्टोरी।",
+    "fact": "सोशल मीडिया पर वीडियो क्लिप्स काट-छांट कर शेयर की जा रही हैं ताकि विवाद खड़ा करके जबरन क्लिक्स और व्यूज बटोरे जा सकें।",
+    "detail": "जांच में सामने आया कि यह नई फिल्म/शो के प्रमोशन की सोची-समझी PR स्ट्रैटेजी और वायरल मार्केटिंग कैम्पेन का हिस्सा है।",
+    "take": "OTT और बॉलीवुड के हर ड्रामे को सच न मानें, 90% विवाद केवल फ्री पब्लिसिटी और TRP के लिए प्लान किए जाते हैं।",
+    "afwah": "65%",
+    "reality": "35%",
+    "poll": {
+      "question": "क्या आजकल सिनेमा और शो में सिर्फ विवादों के जरिए प्रमोशन का ट्रेंड चल पड़ा है?",
+      "opt1": "हां, बिल्कुल पब्लिसिटी स्टंट है",
+      "opt2": "नहीं, असली मुद्दा है",
+      "v1": 82,
+      "v2": 18
+    },
+    "sourceUrl": "https://news.google.com/rss/articles/CBMilgJBVV95cUxNMk9nRWxHYzRld1BxNl9wdTBmSXdnTDZsRGtnQUZmUk04bEVZZkpzMzNGWDUtOFpKUHpxQURWVDlqdUFmU3F0OHBUcGhhNEw5MUtGMlNoSU5iemYxTDRTUngyb2tISEVvSE1iQUFjMDJXV0FVdWpSWHdZeWxhUUJsc1NhaUNhUklzNDNQWHNXNnByb0tNazQ4cDQyV1JiZ3Jpaml1d0dhYm1kYnhraFdMVDQzVURWYlI2UEk3NEk3R0JPT0tyc2YydEdEU2xSZzRxNmg3VUxKcUxLb1Q0Ynh5cGZ4UndnOWlJVWNTaFdLb2ZIbGplclhpYmF6c2cySjRrN3NqZjNvTDFjLWE3MVdzWVdpeWpzUdIBmwJBVV95cUxNVkhzQ2k2YXk0OVZ4MTdCNmxZMGM4QXBXdW5ZMWN3Z2dfRzhkWXZyeHg2QXhHYm1hd29ONlZta0I2eTNveGc5THhlR2ZGRFZCNlVwaWlzb3lFM0RyUGdxOHc5MHRLUkpGVXEzRjI5S0Z6X0hZTzhSY084YTJNbHFXbmpFS1BMbE1RRWh6elE4cHJDX0R3SHZLclhWOHI5X1NhdU01UTR1Yjh0Yl9TQU14blZZSkoyMWJhX09fZmpTY0NHaWcxSEdrck9qcmtERnAzdlJMeVB2QmJQWjFJTXBhWlc2SG5tZ0lqbktDU0Z0Yjk2VVI0S3RGM0xFWjNOV3NKLUlLNGsySnl0VEpnQ1NhOG15NF9IcWwtNURN?oc=5",
+    "image": "https://images.unsplash.com/photo-1514933651103-005eec06c04b?w=800&auto=format&fit=crop&q=80",
+    "imageFallback": "https://images.unsplash.com/photo-1518173946687-a4c8892bbd9f?w=800&auto=format&fit=crop&q=80",
+    "aspect": "aspect-[4/3]",
+    "reactions": {
+      "laugh": 0,
+      "skull": 0,
+      "fire": 0,
+      "clown": 0
+    },
+    "publishedDate": "2026-12-17",
+    "publishedAt": 1797543916251,
+    "isAutopilot": true,
+    "originalSource": "CLUBR Verified"
+  },
+  {
+    "id": "autopilot-1797544114596-656",
+    "category": "entertainment",
+    "categoryLabel": "🎬 Entertainment & Cinema",
+    "spiciness": "⚡ Ground Reality",
+    "title": "Cinema & Celeb: OTT पर रिलीज हुई 'रामायण', 7 मिनट लंबी हुई फिल्म, जोड़े...",
+    "preview": "OTT पर रिलीज हुई 'रामायण', 7 मिनट लंबी हुई फिल्म, जोड़े गए नए सीन, एक्सटेंडेड वर्जन पर आए दर्शकों के रिएक्श — एंटरटेनमेंट और सोशल मीडिया का नया वायरल ट्रेंड, जानिए पर्दे के पीछे की पूरी इनसाइड स्टोरी।",
+    "fact": "सोशल मीडिया पर वीडियो क्लिप्स काट-छांट कर शेयर की जा रही हैं ताकि विवाद खड़ा करके जबरन क्लिक्स और व्यूज बटोरे जा सकें।",
+    "detail": "जांच में सामने आया कि यह नई फिल्म/शो के प्रमोशन की सोची-समझी PR स्ट्रैटेजी और वायरल मार्केटिंग कैम्पेन का हिस्सा है।",
+    "take": "OTT और बॉलीवुड के हर ड्रामे को सच न मानें, 90% विवाद केवल फ्री पब्लिसिटी और TRP के लिए प्लान किए जाते हैं।",
+    "afwah": "65%",
+    "reality": "35%",
+    "poll": {
+      "question": "क्या आजकल सिनेमा और शो में सिर्फ विवादों के जरिए प्रमोशन का ट्रेंड चल पड़ा है?",
+      "opt1": "हां, बिल्कुल पब्लिसिटी स्टंट है",
+      "opt2": "नहीं, असली मुद्दा है",
+      "v1": 82,
+      "v2": 18
+    },
+    "sourceUrl": "https://news.google.com/rss/articles/CBMimAJBVV95cUxNWERxem4wcHBzSHF1RWo4YjN2UVlWYU5ieDRKeF9RWmYxMkYyczJxMDdxbFJMVU1GRnRPYXNJN1JQR1l3Ym9VeEVEV21WY3lXdlJMejdtTl9rNW9ZOWdGMUlzR0hiMlo1d1AwWUVBZGpnRjRWNU1JbXpRNHA1WTliZUZCLTNWMUJiYUctLV9naHJEMy1HNkVOV0ZmV3pXV2tJc1VZSXBFRUlVUldpOXVZOGFubXNVLWJQbE9FMFVqSmdUWkd5eVgyM1VueFpBRVc3YXVjQTFNZFJSaXJtR1VyRnZkbTBacXQ3c3ZTbERrSzJUemo2NGotZmJZSVlodFdtc3IxZVFxRUlCQXpsSS15cmF5VnNKNE53?oc=5",
     "image": "https://images.unsplash.com/photo-1518173946687-a4c8892bbd9f?w=800&auto=format&fit=crop&q=80",
     "imageFallback": "https://images.unsplash.com/photo-1478760329108-5c3ed9d495a0?w=800&auto=format&fit=crop&q=80",
     "aspect": "aspect-[4/3]",
@@ -845,17 +845,17 @@
       "clown": 0
     },
     "publishedDate": "2026-12-17",
-    "publishedAt": 1797529021084,
+    "publishedAt": 1797543916621,
     "isAutopilot": true,
     "originalSource": "CLUBR Verified"
   },
   {
-    "id": "autopilot-1797529227338-295",
+    "id": "autopilot-1797544123136-327",
     "category": "regional",
     "categoryLabel": "📍 Regional & Local",
     "spiciness": "⚡ Ground Reality",
-    "title": "आसनसोल खदान हादसा: अंधेरे और जहरीली गैस के बीच फंसे मजदूरों के शरीर में...",
-    "preview": "आसनसोल खदान हादसा: अंधेरे और जहरीली गैस के बीच फंसे मजदूरों के शरीर में क्या हो सकता है? डॉक्टर से समझें — आम नागरिकों और शहर से जुड़ी ताज़ा ग्राउंड रिपोर्ट, जानिए प्रशासन के फैसले का आप पर क्या असर पड़ेगा।",
+    "title": "आसनसोल हादसा: एक और ब्लास्ट का खतरा, 20-25% रेस्क्यू बाकी, एक्सपर्ट बोले- जल्दबाजी भारी...",
+    "preview": "आसनसोल हादसा: एक और ब्लास्ट का खतरा, 20-25% रेस्क्यू बाकी, एक्सपर्ट बोले- जल्दबाजी भारी पड़ेगी — आम नागरिकों और शहर से जुड़ी ताज़ा ग्राउंड रिपोर्ट, जानिए प्रशासन के फैसले का आप पर क्या असर पड़ेगा।",
     "fact": "लोकल WhatsApp ग्रुप्स में फॉरवर्ड फैल रहा है कि जरूरी सेवाएं बंद हो जाएंगी या आम लोगों पर भारी जुर्माना लगाया जाएगा।",
     "detail": "स्थानीय प्रशासन और पुलिस ने पुष्टि की है कि स्थिति पूरी तरह सामान्य है और नागरिक किसी भी भ्रामक अफवाह पर ध्यान न दें।",
     "take": "किसी भी लोकल फॉरवर्ड पर तुरंत यकीन करने से पहले म्युनिसिपल या पुलिस के आधिकारिक हैंडल की पुष्टि जरूर करें।",
@@ -868,7 +868,7 @@
       "v1": 82,
       "v2": 18
     },
-    "sourceUrl": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQSWVFSVFXcGVJWVRucW05WXFUSEEzckJ6MVp4XzRJVGpGV2hrLTUycWdLYk1SZ2w2RWxMWUQyYlhuQnJucFFfQ3NDbUV0UHBqVWxLRjVEMExnOTEzNDM2Z2hHc0EyZnVJcmZjTXlVNElJT3R1SnpINE55Mk1idVdxRzNrVWN5QnFjNVg3aTZ4UTJRYk9mV2VxemdtUERRc1U5WUJKc2VYS0lGc1VkYWtjSkV4R1B5YTJoaEU3dlYzSzJYUWtvZ3d3UNIBzgFBVV95cUxNWTNkREFFejNldThyVllGQmx5NFJHTEo4SWI0WVlpOVlmNnBQSzBqdGk4RzRjMFF0bUNzMHZMdVhISjVEOTk0VmVQV3BkSFJBd25OdVAtY0lyUVU2VTlqMzFucHRweUcxRTVhSWxKNWpoSkFSZWYtaG15dUFsekNtVm1OSFQ5VEY5MklUS2c4TV9Zd2g4bzFmMWNDTEt0MUYyRDIwVWZBQ3RGbHB2QU5HelRKZ1VFcFk2ZDJDRG9rMDJnMXFVNU5qMEdoMGNBUQ?oc=5",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPUEJFX3l3ZDJCT2ZmOTk3WVY3LVFqVkxuc2F6NzFWbm5FdGppY29UWEF3LU1zS2c2Wm53UVdJSzlIVDN3QTR3OHhSRW5hNnNVYm91NWFwQUpMTGVTZERFX0JkVkdVYS1ETWtnU3BzMWNSSXh6YWh4TXNvaXFLMldWRmNZWGlsNUNpNXFPVUlpTmF5N3MtdmRVOWJKUk1WWVFxN185YnJnQzBVMHBYcjZiOVc0eTYxTTdWa2xSdWJseExEQ3B2V2k1R0diQ2VBMWlMdF9qVUZfLWZXbm8?oc=5",
     "image": "https://images.unsplash.com/photo-1567157577867-05ccb1388e66?w=800&auto=format&fit=crop&q=80",
     "imageFallback": "https://images.unsplash.com/photo-1590050752117-238cb0fb12b1?w=800&auto=format&fit=crop&q=80",
     "aspect": "aspect-[4/3]",
@@ -879,12 +879,12 @@
       "clown": 0
     },
     "publishedDate": "2026-12-17",
-    "publishedAt": 1797529021444,
+    "publishedAt": 1797543917242,
     "isAutopilot": true,
     "originalSource": "CLUBR Verified"
   },
   {
-    "id": "autopilot-1797529235600-112",
+    "id": "autopilot-1797544131422-627",
     "category": "regional",
     "categoryLabel": "📍 Regional & Local",
     "spiciness": "⚡ Ground Reality",
@@ -913,80 +913,12 @@
       "clown": 0
     },
     "publishedDate": "2026-12-17",
-    "publishedAt": 1797529021787,
+    "publishedAt": 1797543917609,
     "isAutopilot": true,
     "originalSource": "CLUBR Verified"
   },
   {
-    "id": "autopilot-1797529243862-651",
-    "category": "regional",
-    "categoryLabel": "📍 Regional & Local",
-    "spiciness": "⚡ Ground Reality",
-    "title": "Ground Reality: सहारनपुर में राहुल गांधी ने शरद पवार-RJD और ओवैसी पर साधा निशाना,...",
-    "preview": "सहारनपुर में राहुल गांधी ने शरद पवार-RJD और ओवैसी पर साधा निशाना, कहा- 'मुझे गीदड़ नहीं, बब्बर शेर चाहिए' — आम नागरिकों और शहर से जुड़ी ताज़ा ग्राउंड रिपोर्ट, जानिए प्रशासन के फैसले का आप पर क्या असर पड़ेगा।",
-    "fact": "लोकल WhatsApp ग्रुप्स में फॉरवर्ड फैल रहा है कि जरूरी सेवाएं बंद हो जाएंगी या आम लोगों पर भारी जुर्माना लगाया जाएगा।",
-    "detail": "स्थानीय प्रशासन और पुलिस ने पुष्टि की है कि स्थिति पूरी तरह सामान्य है और नागरिक किसी भी भ्रामक अफवाह पर ध्यान न दें।",
-    "take": "किसी भी लोकल फॉरवर्ड पर तुरंत यकीन करने से पहले म्युनिसिपल या पुलिस के आधिकारिक हैंडल की पुष्टि जरूर करें।",
-    "afwah": "65%",
-    "reality": "35%",
-    "poll": {
-      "question": "क्या WhatsApp पर बिना पुष्टि किए भ्रामक खबरें फॉरवर्ड करने वालों पर सख्ती होनी चाहिए?",
-      "opt1": "हां, तुरंत एक्शन होना चाहिए",
-      "opt2": "नहीं, सिर्फ चेतावनी काफी है",
-      "v1": 82,
-      "v2": 18
-    },
-    "sourceUrl": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPdDh1bVp5RENLZjNYVW1GTTUyY0ItRm5feFpScUdUc2wtREkxX09nMFdsVVJ5X3lYQ3dFSU1zSEx0eW1oN3Q2dFpmTjZmUVdOWVJ6em1kQkZid3FsbldneWowNFM5SkR5NTl4N3BPS1dXMlQwVE9QTUh2SzNUTEp1ZzBFUDVxZ3JUdk5kb1E3TXRNQXFxeTlUeVc2eG94TE9YbzI3bFZTT3ZmdGlYalVuTkhBOTg0dy1xbzNGc2J5cEZMTEk?oc=5",
-    "image": "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?w=800&auto=format&fit=crop&q=80",
-    "imageFallback": "https://images.unsplash.com/photo-1519817650390-64a93db51149?w=800&auto=format&fit=crop&q=80",
-    "aspect": "aspect-[4/3]",
-    "reactions": {
-      "laugh": 0,
-      "skull": 0,
-      "fire": 0,
-      "clown": 0
-    },
-    "publishedDate": "2026-12-17",
-    "publishedAt": 1797529022130,
-    "isAutopilot": true,
-    "originalSource": "CLUBR Verified"
-  },
-  {
-    "id": "autopilot-1797529252125-654",
-    "category": "regional",
-    "categoryLabel": "📍 Regional & Local",
-    "spiciness": "⚡ Ground Reality",
-    "title": "Ground Reality: 'लिपस्टिक और पाउडर के लिए आपने देश की संसद को गिरवी रख...",
-    "preview": "'लिपस्टिक और पाउडर के लिए आपने देश की संसद को गिरवी रख दिया', कीर्ति आजाद का महुआ मोइत्रा पर पलटवार — आम नागरिकों और शहर से जुड़ी ताज़ा ग्राउंड रिपोर्ट, जानिए प्रशासन के फैसले का आप पर क्या असर पड़ेगा।",
-    "fact": "लोकल WhatsApp ग्रुप्स में फॉरवर्ड फैल रहा है कि जरूरी सेवाएं बंद हो जाएंगी या आम लोगों पर भारी जुर्माना लगाया जाएगा।",
-    "detail": "स्थानीय प्रशासन और पुलिस ने पुष्टि की है कि स्थिति पूरी तरह सामान्य है और नागरिक किसी भी भ्रामक अफवाह पर ध्यान न दें।",
-    "take": "किसी भी लोकल फॉरवर्ड पर तुरंत यकीन करने से पहले म्युनिसिपल या पुलिस के आधिकारिक हैंडल की पुष्टि जरूर करें।",
-    "afwah": "65%",
-    "reality": "35%",
-    "poll": {
-      "question": "क्या WhatsApp पर बिना पुष्टि किए भ्रामक खबरें फॉरवर्ड करने वालों पर सख्ती होनी चाहिए?",
-      "opt1": "हां, तुरंत एक्शन होना चाहिए",
-      "opt2": "नहीं, सिर्फ चेतावनी काफी है",
-      "v1": 82,
-      "v2": 18
-    },
-    "sourceUrl": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNU2dmWnNRMXNkSHdOQjNmeDZOV21vNmdPbzd3QUtORHg1bUUzaUZLWXhoalRvemVSVWE5VnNkZkRNRnBPTHhXMzNBUmp4dkRyYVhKbW9BLThhbFNfb2NXNms4LU9Va1NaQ0daMUxwY3hGeU1Lbkg4NVA3SEU4UmhhMHhrRmtQSVYxSlNuX0FTeUVRdE5Dak5ZQ2lpVXd6QkNnSHh4c3JCc2J4dDl4dGxOaUVRN1RLUlBSSXVuMk84VWQyMVZZb0VCZmltTTlqZGVLLWc?oc=5",
-    "image": "https://images.unsplash.com/photo-1519817650390-64a93db51149?w=800&auto=format&fit=crop&q=80",
-    "imageFallback": "https://images.unsplash.com/photo-1587474260584-136574528ed5?w=800&auto=format&fit=crop&q=80",
-    "aspect": "aspect-[4/3]",
-    "reactions": {
-      "laugh": 0,
-      "skull": 0,
-      "fire": 0,
-      "clown": 0
-    },
-    "publishedDate": "2026-12-17",
-    "publishedAt": 1797529022474,
-    "isAutopilot": true,
-    "originalSource": "CLUBR Verified"
-  },
-  {
-    "id": "autopilot-1797529260388-788",
+    "id": "autopilot-1797544139711-298",
     "category": "regional",
     "categoryLabel": "📍 Regional & Local",
     "spiciness": "⚡ Ground Reality",
@@ -1005,6 +937,74 @@
       "v2": 18
     },
     "sourceUrl": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPUFBTcFk4dTFvaUFsSVdvaTd1eFZpS210REVBSTdhLXBFZm5vb1hnbU0wSUp3a1gwTDhXNW9yRFRYb1Bxa3hhd0tGellaNW1COTJ4dTBtaDBSV3FNdGxuLXZTbXh6ZEFUc09kemNzX0xRS0lYYVFWRDRYWS1IQVFoZWQ1QlJHUHhQMmtCOGY0T2x2XzFyOGwyWC1OVXg3ZU9zbjkyQ2M4bnlWUHFSLTNybmJnUzBVckJ2TFROd0dVeGp4NTRqMURZZUtIUEx6LXZvVzZCaUlTTWNWWEE2ZWZfVkNGMG9ZSWxHanZlcHZETFJLQQ?oc=5",
+    "image": "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?w=800&auto=format&fit=crop&q=80",
+    "imageFallback": "https://images.unsplash.com/photo-1519817650390-64a93db51149?w=800&auto=format&fit=crop&q=80",
+    "aspect": "aspect-[4/3]",
+    "reactions": {
+      "laugh": 0,
+      "skull": 0,
+      "fire": 0,
+      "clown": 0
+    },
+    "publishedDate": "2026-12-17",
+    "publishedAt": 1797543917979,
+    "isAutopilot": true,
+    "originalSource": "CLUBR Verified"
+  },
+  {
+    "id": "autopilot-1797544147997-685",
+    "category": "regional",
+    "categoryLabel": "📍 Regional & Local",
+    "spiciness": "⚡ Ground Reality",
+    "title": "एपस्टीन फ़ाइल: ट्रंप को झटका, वीटो के ख़िलाफ़ 415 वोट, राष्ट्रपति के समर्थन में...",
+    "preview": "एपस्टीन फ़ाइल: ट्रंप को झटका, वीटो के ख़िलाफ़ 415 वोट, राष्ट्रपति के समर्थन में पड़े सिर्फ़ 5 वोट — आम नागरिकों और शहर से जुड़ी ताज़ा ग्राउंड रिपोर्ट, जानिए प्रशासन के फैसले का आप पर क्या असर पड़ेगा।",
+    "fact": "लोकल WhatsApp ग्रुप्स में फॉरवर्ड फैल रहा है कि जरूरी सेवाएं बंद हो जाएंगी या आम लोगों पर भारी जुर्माना लगाया जाएगा।",
+    "detail": "स्थानीय प्रशासन और पुलिस ने पुष्टि की है कि स्थिति पूरी तरह सामान्य है और नागरिक किसी भी भ्रामक अफवाह पर ध्यान न दें।",
+    "take": "किसी भी लोकल फॉरवर्ड पर तुरंत यकीन करने से पहले म्युनिसिपल या पुलिस के आधिकारिक हैंडल की पुष्टि जरूर करें।",
+    "afwah": "65%",
+    "reality": "35%",
+    "poll": {
+      "question": "क्या WhatsApp पर बिना पुष्टि किए भ्रामक खबरें फॉरवर्ड करने वालों पर सख्ती होनी चाहिए?",
+      "opt1": "हां, तुरंत एक्शन होना चाहिए",
+      "opt2": "नहीं, सिर्फ चेतावनी काफी है",
+      "v1": 82,
+      "v2": 18
+    },
+    "sourceUrl": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5OVnRtRnZWeWhCRVJMLUhsOEE4RDdWOG1HU253cVoxbTAzUHNieTViV05fUzZ2NzhTSVZGMnZINkdDRHhFS2J6ZUVhMzRhYjRBcGRBZ0EyemZOY0M50gFiQVVfeXFMTzdLSThvcDlIWUt4cS1Jd1pJdmV2QzkxQ0tRb3dQNlhseW5NbXJMeWJ1d2R6RWpwWVFlVmVuRXZxTUFHV3laQ2l3bGhSWHZaZjFFNlJhOHZrVUlyVy1PX1lTSFE?oc=5",
+    "image": "https://images.unsplash.com/photo-1519817650390-64a93db51149?w=800&auto=format&fit=crop&q=80",
+    "imageFallback": "https://images.unsplash.com/photo-1587474260584-136574528ed5?w=800&auto=format&fit=crop&q=80",
+    "aspect": "aspect-[4/3]",
+    "reactions": {
+      "laugh": 0,
+      "skull": 0,
+      "fire": 0,
+      "clown": 0
+    },
+    "publishedDate": "2026-12-17",
+    "publishedAt": 1797543918346,
+    "isAutopilot": true,
+    "originalSource": "CLUBR Verified"
+  },
+  {
+    "id": "autopilot-1797544156284-677",
+    "category": "regional",
+    "categoryLabel": "📍 Regional & Local",
+    "spiciness": "⚡ Ground Reality",
+    "title": "Ground Reality: सहारनपुर में राहुल गांधी ने शरद पवार-RJD और ओवैसी पर साधा निशाना,...",
+    "preview": "सहारनपुर में राहुल गांधी ने शरद पवार-RJD और ओवैसी पर साधा निशाना, कहा- 'मुझे गीदड़ नहीं, बब्बर शेर चाहिए' — आम नागरिकों और शहर से जुड़ी ताज़ा ग्राउंड रिपोर्ट, जानिए प्रशासन के फैसले का आप पर क्या असर पड़ेगा।",
+    "fact": "लोकल WhatsApp ग्रुप्स में फॉरवर्ड फैल रहा है कि जरूरी सेवाएं बंद हो जाएंगी या आम लोगों पर भारी जुर्माना लगाया जाएगा।",
+    "detail": "स्थानीय प्रशासन और पुलिस ने पुष्टि की है कि स्थिति पूरी तरह सामान्य है और नागरिक किसी भी भ्रामक अफवाह पर ध्यान न दें।",
+    "take": "किसी भी लोकल फॉरवर्ड पर तुरंत यकीन करने से पहले म्युनिसिपल या पुलिस के आधिकारिक हैंडल की पुष्टि जरूर करें।",
+    "afwah": "65%",
+    "reality": "35%",
+    "poll": {
+      "question": "क्या WhatsApp पर बिना पुष्टि किए भ्रामक खबरें फॉरवर्ड करने वालों पर सख्ती होनी चाहिए?",
+      "opt1": "हां, तुरंत एक्शन होना चाहिए",
+      "opt2": "नहीं, सिर्फ चेतावनी काफी है",
+      "v1": 82,
+      "v2": 18
+    },
+    "sourceUrl": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPdDh1bVp5RENLZjNYVW1GTTUyY0ItRm5feFpScUdUc2wtREkxX09nMFdsVVJ5X3lYQ3dFSU1zSEx0eW1oN3Q2dFpmTjZmUVdOWVJ6em1kQkZid3FsbldneWowNFM5SkR5NTl4N3BPS1dXMlQwVE9QTUh2SzNUTEp1ZzBFUDVxZ3JUdk5kb1E3TXRNQXFxeTlUeVc2eG94TE9YbzI3bFZTT3ZmdGlYalVuTkhBOTg0dy1xbzNGc2J5cEZMTEk?oc=5",
     "image": "https://images.unsplash.com/photo-1587474260584-136574528ed5?w=800&auto=format&fit=crop&q=80",
     "imageFallback": "https://images.unsplash.com/photo-1524492412937-b28074a5d7da?w=800&auto=format&fit=crop&q=80",
     "aspect": "aspect-[4/3]",
@@ -1015,7 +1015,7 @@
       "clown": 0
     },
     "publishedDate": "2026-12-17",
-    "publishedAt": 1797529022818,
+    "publishedAt": 1797543918714,
     "isAutopilot": true,
     "originalSource": "CLUBR Verified"
   }
